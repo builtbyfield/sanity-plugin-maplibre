@@ -30,7 +30,7 @@ It replaces the `geopoint` input and adds a `geopointRadius` type. Existing cont
 npm install sanity-plugin-maplibre
 ```
 
-It works with Sanity Studio v5 and v6 (React 19.2), with nothing extra to set up on either.
+It works with Sanity Studio v6 and v7 (React 19.2), with nothing extra to set up on either.
 
 ## Usage
 

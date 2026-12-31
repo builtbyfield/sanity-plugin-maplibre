@@ -9,7 +9,7 @@ pnpm --filter sanity-plugin-maplibre-dev harness   # the map components alone, n
 pnpm test          # unit tests, watch mode
 pnpm check         # lint, typecheck, unit tests, build, smoke test
 pnpm e2e           # browser tests against the harness
-pnpm check:studios # builds a Studio on Sanity 5 and on Sanity 6 with the packed plugin
+pnpm check:studios # builds a Studio on Sanity 6 and on Sanity 7 with the packed plugin
 ```
 
 Add a changeset (`pnpm changeset`) to any PR that changes behavior. See [Releasing](#releasing).

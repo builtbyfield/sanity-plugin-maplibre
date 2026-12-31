@@ -8,8 +8,8 @@ import { afterEach, describe, expect, it, vi } from "vitest"
 import { InputLayout } from "../src/input/input-layout"
 
 // ChangeIndicator needs the Studio's form context.
-vi.mock("sanity", async original => ({
-  ...(await original<typeof import("sanity")>()),
+vi.mock("sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy", async original => ({
+  ...(await original<typeof import("sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy")>()),
   ChangeIndicator: ({ children }: { children: ReactNode }) => <>{children}</>,
 }))
 
