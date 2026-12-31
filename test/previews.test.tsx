@@ -32,14 +32,17 @@ vi.mock("../src/map/snapshot", async original => ({
 }))
 
 // Sanity's diff and preview components need the Studio; these stand-ins render what they're given.
-vi.mock("sanity", async original => ({
-  ...(await original<typeof import("sanity")>()),
+vi.mock("sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy", async original => ({
+  ...(await original<typeof import("sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy")>()),
   DiffFromTo: ({ diff, previewComponent: Preview }: { diff: { fromValue: unknown, toValue: unknown }, previewComponent: (props: { value: unknown }) => ReactNode }) => (
     <div>
       <div data-testid="from"><Preview value={diff.fromValue} /></div>
       <div data-testid="to"><Preview value={diff.toValue} /></div>
     </div>
   ),
+}))
+vi.mock("sanity", async original => ({
+  ...(await original<typeof import("sanity")>()),
   DefaultPreview: ({ title, subtitle, media }: { title: ReactNode, subtitle?: ReactNode, media?: ReactNode }) => (
     <div>
       <span data-testid="title">{title}</span>

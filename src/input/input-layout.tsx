@@ -3,7 +3,7 @@ import type { ObjectInputProps } from "sanity"
 import { EditIcon } from "@sanity/icons/Edit"
 import { TrashIcon } from "@sanity/icons/Trash"
 import { Box, Button, Dialog, Grid, Stack } from "@sanity/ui"
-import { ChangeIndicator } from "sanity"
+import { ChangeIndicator } from "sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy"
 import { useEditDialog } from "./use-edit-dialog"
 
 interface InputLayoutProps {
